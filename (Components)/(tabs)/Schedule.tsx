@@ -1,6 +1,5 @@
 import { StyleSheet, Text, View, Modal, Pressable, FlatList } from 'react-native';
 import {useCallback, useEffect, useState } from 'react';
-import AppLoading from 'expo-app-loading';
 import { doc, getDoc, Timestamp } from 'firebase/firestore';
 import { Props, item, userListObj, userPublic } from '../../types';
 import { DATABASE } from '../../firebaseConfig';
